@@ -227,3 +227,20 @@ This is a practical starter control plane, not a production-certified orchestrat
 - `docs/PLATFORMS.md`
 - `docs/evidence/README.md`
 >>>>>>> 61db78b (Initial import of MiddlewareControlPlane)
+
+## Install
+
+Clone the repository and run it from the project folder:
+
+```bash
+git clone https://github.com/pramodmuppala/MiddlewareControlPlane.git
+cd MiddlewareControlPlane
+python mcp.py --config configs/tomcat-local.yaml --once --dry-run
+```
+
+## Using this project?
+
+If you run this in your own environment, please add yourself to
+[ADOPTERS.md](ADOPTERS.md) with a pull request. Questions and reports of
+how it went are welcome in [Discussions](https://github.com/pramodmuppala/MiddlewareControlPlane/discussions)
+or as an [issue](https://github.com/pramodmuppala/MiddlewareControlPlane/issues).
